@@ -1,0 +1,74 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const email = 'doppeldevs@gmail.com';
+const mailto = `mailto:${email}?subject=${encodeURIComponent('Delete my account or data')}&body=${encodeURIComponent('Game: \nWhat I would like deleted: \n')}`;
+---
+
+<Layout
+	title="Delete Your Account or Data — Doppel Studios"
+	description="How to ask Doppel Studios to delete your game account or personal data."
+>
+	<section class="max-w-2xl mx-auto px-6 py-20">
+		<h1 class="font-heading text-4xl font-bold mb-4 text-center">Delete Your Account or Data</h1>
+		<p class="text-[var(--text-muted)] mb-10 text-center">
+			For Tranquil Pond and all other games by Doppel Studios LLC
+		</p>
+
+		<div class="card-surface rounded-2xl p-8 mb-6">
+			<h2 class="font-heading text-xl font-bold mb-4">How to ask</h2>
+			<ol class="list-decimal list-outside pl-5 space-y-2 text-[var(--text-muted)] mb-6">
+				<li>
+					Email <a href={mailto} class="link-accent">{email}</a> from the address you used with us.
+				</li>
+				<li>Tell us which game it's about and what you'd like deleted.</li>
+				<li>We'll reply within one month to confirm it's done, or to ask for anything we need to find your data.</li>
+			</ol>
+			<a href={mailto} class="btn-accent inline-block px-8 py-3 rounded-full font-heading font-semibold transition-all">
+				Email a deletion request
+			</a>
+			<p class="text-sm text-[var(--text-muted)] mt-4">It's free, and you don't need to give a reason.</p>
+		</div>
+
+		<div class="card-surface rounded-2xl p-8 mb-6">
+			<h2 class="font-heading text-xl font-bold mb-4">Tranquil Pond</h2>
+			<ul class="list-disc list-outside pl-5 space-y-3 text-[var(--text-muted)]">
+				<li>
+					<strong class="text-[var(--text)]">Accounts:</strong> Tranquil Pond doesn't have player
+					accounts, so there is no account to delete.
+				</li>
+				<li>
+					<strong class="text-[var(--text)]">Your pond:</strong> it's saved on your device.
+					Uninstalling the game removes it from that device, and it can't be recovered afterwards.
+				</li>
+				<li>
+					<strong class="text-[var(--text)]">Play statistics:</strong> the game sends us things like
+					rounds played and flowers merged, with a random ID instead of your name or email. We
+					usually can't tell which statistics are yours.
+				</li>
+			</ul>
+		</div>
+
+		<div class="card-surface rounded-2xl p-8">
+			<h2 class="font-heading text-xl font-bold mb-4">What we delete and what we keep</h2>
+			<ul class="list-disc list-outside pl-5 space-y-3 text-[var(--text-muted)]">
+				<li>
+					<strong class="text-[var(--text)]">Deleted:</strong> your email address, mailing list
+					sign-up, survey answers, messages, and any other personal data we can match to you.
+				</li>
+				<li>
+					<strong class="text-[var(--text)]">Kept:</strong> only what the law requires us to keep, for
+					as long as it requires.
+				</li>
+				<li>
+					<strong class="text-[var(--text)]">Purchases:</strong> Google Play and the App Store handle
+					payments and keep their own records. We can't delete those for you.
+				</li>
+			</ul>
+			<p class="text-[var(--text-muted)] mt-6">
+				Read our <a href="/privacy" class="link-accent">Privacy Policy</a> for more about the data we
+				collect and your rights.
+			</p>
+		</div>
+	</section>
+</Layout>
